@@ -1,6 +1,6 @@
-# GG — OpenStreetMap places and cities
+# Guernsey — OpenStreetMap places and cities
 
-The named places and the cities of **GG** (GG), cut so
+The named places and the cities of **Guernsey** (GG), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
